@@ -1,0 +1,16 @@
+{
+  "name": "Renew Hair & Beauty",
+  "short_name": "Renew",
+  "start_url": "/admin",
+  "display": "standalone",
+  "background_color": "#0F4C36",
+  "theme_color": "#0F4C36",
+  "icons": [
+    {
+      "src": "/renew-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
